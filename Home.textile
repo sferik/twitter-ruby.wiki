@@ -1,3 +1,0 @@
-Welcome to the twitter wiki!
-
-"Read more and see pics on the twitter gem website":http://twitter.rubyforge.org/
