@@ -3,7 +3,7 @@ Apps
 
 Does your app use the twitter gem? Add it to the list below! (Please maintain alphabetical order.)
 
-* [140 Proof](http://www.140proof.com)
-* [Claritty](http://claritty.com/)
-* [Coffee Bean Technology](http://www.coffeebeantech.com)
-* [TweetCongress.org](http://tweetcongress.org)
+* [140 Proof](http://www.140proof.com) ([@140proofads](http://twitter.com/#!/140proofads))
+* [Claritty](http://claritty.com/) ([@clarittyapp](http://twitter.com/#!/clarittyapp))
+* [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](http://twitter.com/#!/coffeebeantech))
+* [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
