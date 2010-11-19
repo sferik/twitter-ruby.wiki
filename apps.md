@@ -7,3 +7,4 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Claritty](http://claritty.com/) ([@clarittyapp](http://twitter.com/#!/clarittyapp))
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](http://twitter.com/#!/coffeebeantech))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
+* [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
