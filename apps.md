@@ -6,6 +6,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [140 Proof](http://www.140proof.com) ([@140proofads](http://twitter.com/#!/140proofads))
 * [camelcamelcamel](http://camelcamelcamel.com) ([@camelcamelcamel](http://twitter.com/#!/camelcamelcamel))
 * [CareerFoo](https://careerfoo.com) ([@CareerFoo](http://twitter.com/#!/careerfoo))
+* [chirpstats](http://chirpstats.com/) ([@chirpstats](http://twitter.com/#!/chirpstats))
 * [Claritty](http://claritty.com/) ([@clarittyapp](http://twitter.com/#!/clarittyapp))
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](http://twitter.com/#!/coffeebeantech))
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
