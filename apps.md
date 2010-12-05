@@ -10,6 +10,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Claritty](http://claritty.com/) ([@clarittyapp](http://twitter.com/#!/clarittyapp))
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](http://twitter.com/#!/coffeebeantech))
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
+* [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
