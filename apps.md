@@ -15,5 +15,6 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
+* [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
 
 
