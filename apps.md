@@ -16,5 +16,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
 * [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
+* [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](http://twitter.com/#!/tweeterchannels))
+
 
 
