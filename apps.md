@@ -14,6 +14,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
+* [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
 * [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](http://twitter.com/#!/tweeterchannels))
