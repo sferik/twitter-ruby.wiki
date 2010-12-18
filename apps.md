@@ -17,6 +17,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
 * [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](http://twitter.com/#!/tweeterchannels))
+* [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
 
 
 
