@@ -13,7 +13,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
-* [Muhadib.com](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
+* [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
