@@ -12,6 +12,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
+* [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
@@ -23,6 +24,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [twitter2jabber](https://github.com/blackwinter/twitter2jabber) ([@blackwinter221E](http://twitter.com/#!/blackwinter221E))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
 * [ConPong](http://conpong.com) ([@conpong](http://twitter.com/#!/conpong))
+
 
 
 
