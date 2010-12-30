@@ -15,6 +15,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
+* [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](http://twitter.com/#!/nswbushfires))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
