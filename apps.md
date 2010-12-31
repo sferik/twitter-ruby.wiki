@@ -13,6 +13,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
+* [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
