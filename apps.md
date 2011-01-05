@@ -25,4 +25,5 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](http://twitter.com/#!/tweeterchannels))
 * [twitter2jabber](https://github.com/blackwinter/twitter2jabber) ([@blackwinter221E](http://twitter.com/#!/blackwinter221E))
+* [WeHandledIt](http://wehandledit.com) ([@wehandledit](http://twitter.com/#!/wehandledit))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
