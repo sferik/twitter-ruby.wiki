@@ -12,6 +12,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [ConPong](http://conpong.com) ([@conpong](http://twitter.com/#!/conpong))
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
+* [Emailium](http://emailium.com) ([@emailium](http://twitter.com/#!/emailium))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
