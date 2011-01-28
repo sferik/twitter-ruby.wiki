@@ -1,0 +1,18 @@
+Twitter::Client.new(options={}) accept same options like Twitter.configure, so you can configure it locally, per user
+
+e.g. in config/initiliazers/twitter.rb
+
+```ruby
+Twitter.configure do |config|
+  config.consumer_key = YOUR_CONSUMER_KEY
+  config.consumer_secret = YOUR_CONSUMER_SECRET
+end
+```
+
+In some controller
+
+```ruby
+def create
+  client = Twitter::Client.new(:oauth_token => "", :oauth_token_secret => "")
+end
+```
