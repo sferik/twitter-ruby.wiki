@@ -21,6 +21,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](http://twitter.com/#!/_mm6))
+* [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](http://twitter.com/#!/c0ri))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](http://twitter.com/#!/nswbushfires))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
