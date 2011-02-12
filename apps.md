@@ -4,6 +4,7 @@ Apps
 Does your app use the twitter gem? Add it to the list below! (Please maintain alphabetical order.)
 
 * [140 Proof](http://www.140proof.com) ([@140proofads](http://twitter.com/#!/140proofads))
+* [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](http://twitter.com/tatejohnson))
 * [camelcamelcamel](http://camelcamelcamel.com) ([@camelcamelcamel](http://twitter.com/#!/camelcamelcamel))
 * [CareerFoo](https://careerfoo.com) ([@CareerFoo](http://twitter.com/#!/careerfoo))
 * [chirpstats](http://chirpstats.com/) ([@chirpstats](http://twitter.com/#!/chirpstats))
