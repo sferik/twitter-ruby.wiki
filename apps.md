@@ -25,6 +25,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](http://twitter.com/#!/_mm6))
 * [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](http://twitter.com/#!/c0ri))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](http://twitter.com/#!/nswbushfires))
+* [PressDoc](http://pressdoc.com) ([@pressdoc](http://twitter.com/#!/pressdoc))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
