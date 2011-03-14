@@ -27,6 +27,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](http://twitter.com/#!/nswbushfires))
 * [PressDoc](http://pressdoc.com) ([@pressdoc](http://twitter.com/#!/pressdoc))
 * [Qrait](http://qrait.com) ([@qrait](http://twitter.com/#!/qrait))
+* [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](http://twitter.com/#!/_obi))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
