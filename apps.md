@@ -20,6 +20,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
+* [KrasMall](http://krasmall.ru) ([@andrewgr](http://twitter.com/#!/krasmall))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](http://twitter.com/#!/_mm6))
