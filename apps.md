@@ -39,3 +39,4 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](http://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
 * [RigsEnvy](http://www.rigsenvy.com)
+* [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](http://twitter.com/imkermarkt))
