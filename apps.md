@@ -20,6 +20,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
+* [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](http://twitter.com/imkermarkt))
 * [KrasMall](http://krasmall.ru) ([@krasmall](http://twitter.com/#!/krasmall))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
@@ -39,4 +40,3 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](http://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
 * [RigsEnvy](http://www.rigsenvy.com)
-* [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](http://twitter.com/imkermarkt))
