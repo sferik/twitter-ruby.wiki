@@ -19,6 +19,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Emailium](http://emailium.com) ([@emailium](http://twitter.com/#!/emailium))
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](http://twitter.com/#!/c0ri))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](http://twitter.com/#!/flowtown))
+* [Hamburg on Ruby](http://hamburg.onruby.de) ([@phoet](http://twitter.com/#!/phoet))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
 * [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](http://twitter.com/imkermarkt))
