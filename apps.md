@@ -35,6 +35,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](http://twitter.com/#!/_obi))
 * [StarTakip](http://www.startakip.com/) ([@startakip](http://twitter.com/#!/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](http://twitter.com/#!/stippleit))
+* [TownMotion](http://www.townmotion.com) ([@townmotion](http://twitter.com/#!/townmotion))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](http://twitter.com/#!/tweetcongress))
 * [Twegather](http://twegather.com) ([@twegather](http://twitter.com/#!/twegather))
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](http://twitter.com/#!/tweeterchannels))
