@@ -44,6 +44,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [WeHandledIt](http://wehandledit.com) ([@wehandledit](http://twitter.com/#!/wehandledit))
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](http://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](http://twitter.com/#!/wisdom_of_fans))
+* [YourDoku](http://yourdoku.com) ([@yourdoku](http://twitter.com/#!/yourdoku))
 * [RigsEnvy](http://www.rigsenvy.com)
 * [Let It Cast](https://letitcast.com)
 * [UnfollowYou](https://github.com/babi4/unfollowyou) ([@UnfollowYou](http://twitter.com/unfollowyou))
