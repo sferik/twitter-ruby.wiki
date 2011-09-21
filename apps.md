@@ -24,6 +24,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](http://twitter.com/#!/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](http://twitter.com/#!/ijourney_com))
 * [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](http://twitter.com/imkermarkt))
+* [InfraJobsHQ](http://infrajobshq.com) ([@infrajobshq](http://twitter.com/#!/infrajobshq))
 * [KrasMall](http://krasmall.ru) ([@krasmall](http://twitter.com/#!/krasmall))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](http://twitter.com/#!/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](http://twitter.com/#!/Roy_man))
