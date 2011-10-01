@@ -14,6 +14,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](http://twitter.com/#!/coffeebeantech))
 * [ConPong](http://conpong.com) ([@conpong](http://twitter.com/#!/conpong))
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](http://twitter.com/#!/joindiaspora))
+* [dkmvs](http://dkmvs.com)([@dkmvs_com](http://twitter.com/dkmvs_com))
 * [Echosphr](http://www.echosphr.com) ([@echosphr](http://twitter.com/#!/echosphr))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](http://twitter.com/#!/mat_kelcey))
 * [Elxn41.ca](http://www.elxn41.ca) ([@cbrulak](http://twitter.com/cbrulak))
