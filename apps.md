@@ -7,6 +7,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [AngelList](http://angel.co) ([@angellist](http://twitter.com/#!/angellist))
 * [Api Market](http://www.api-market.net) ([@apimarket1](http://twitter.com/apimarket1))
 * [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](http://twitter.com/tatejohnson))
+* [Brevidy](http://brevidy.com) ([@brevidy](http://twitter.com/#!/brevidy))
 * [camelcamelcamel](http://camelcamelcamel.com) ([@camelcamelcamel](http://twitter.com/#!/camelcamelcamel))
 * [CareerFoo](https://careerfoo.com) ([@CareerFoo](http://twitter.com/#!/careerfoo))
 * [chirpstats](http://chirpstats.com/) ([@chirpstats](http://twitter.com/#!/chirpstats))
