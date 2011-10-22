@@ -22,6 +22,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Elxn41.ca](http://www.elxn41.ca) ([@cbrulak](https://twitter.com/cbrulak))
 * [Emailium](http://emailium.com) ([@emailium](https://twitter.com/emailium))
 * [EncontreSeuPacote](http://www.encontreseupacote.com.br) ([@encontrepacote](https://twitter.com/encontrepacote))
+* [Favstar.fm](http://favstar.fm) ([@favstar](https://twitter.com/favstar))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](https://twitter.com/flowtown))
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [GoPollGo](http://gopollgo.com) ([@GoPollGo](https://twitter.com/GoPollGo))
