@@ -7,6 +7,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [AngelList](http://angel.co) ([@angellist](https://twitter.com/angellist))
 * [Api Market](http://www.api-market.net) ([@apimarket1](https://twitter.com/apimarket1))
 * [Atomic Leagues](http://www.atomicleagues.com) ([@atomicleagues](https://twitter.com/atomicleagues))
+* [Auto Climbing Tips](https://github.com/jms301/auto-climb-tips) ([@autoclimbingtip](https://twitter.com/autoclimbingtip))
 * [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](https://twitter.com/tatejohnson))
 * [BoxRockit](http://boxrockit.com) ([@boxrockit](https://twitter.com/boxrockit))
 * [Brevidy](http://brevidy.com) ([@brevidy](https://twitter.com/brevidy))
