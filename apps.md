@@ -47,6 +47,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Shuffler.fm](http://shuffler.fm)([@shufflerfm](https://twitter.com/shufflerfm))
 * [StarTakip](http://www.startakip.com/) ([@startakip](https://twitter.com/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](https://twitter.com/stippleit))
+* [t: A command-line interface for Twitter](https://github.com/sferik/t)
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](https://twitter.com/tweetcongress))
