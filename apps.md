@@ -28,6 +28,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Flowtown](http://www.flowtown.com) ([@flowtown](https://twitter.com/flowtown))
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [GoPollGo](http://gopollgo.com) ([@GoPollGo](https://twitter.com/GoPollGo))
+* [HALL.com](http://hall.com) ([@hall](https://twitter.com/hall))
 * [Hamburg on Ruby](http://hamburg.onruby.de) ([@phoet](https://twitter.com/phoet))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](https://twitter.com/ALindeman))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](https://twitter.com/ijourney_com))
