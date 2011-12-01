@@ -42,6 +42,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](https://twitter.com/nswbushfires))
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
+* [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
 * [Qrait](http://qrait.com) ([@qrait](https://twitter.com/qrait))
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](https://twitter.com/_obi))
 * [RigsEnvy](http://www.rigsenvy.com)
