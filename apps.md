@@ -20,6 +20,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](https://twitter.com/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](https://twitter.com/mat_kelcey))
 * [dkmvs](http://dkmvs.com)([@dkmvs_com](https://twitter.com/dkmvs_com))
+* [Dynamic-Bio](http://dynamicbio) ([@janderson](https://twitter.com/janderson))
 * [Echosphr](http://www.echosphr.com) ([@echosphr](https://twitter.com/echosphr))
 * [Elxn41.ca](http://www.elxn41.ca) ([@cbrulak](https://twitter.com/cbrulak))
 * [Emailium](http://emailium.com) ([@emailium](https://twitter.com/emailium))
