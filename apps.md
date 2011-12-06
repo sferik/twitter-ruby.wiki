@@ -17,7 +17,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Claritty](http://claritty.com/) ([@clarittyapp](https://twitter.com/clarittyapp))
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](https://twitter.com/coffeebeantech))
 * [ConPong](http://conpong.com) ([@conpong](https://twitter.com/conpong))
-* [Diaspora](http://www.joindiaspora.com) ([@joindiaspora](https://twitter.com/joindiaspora))
+* [Diaspora](https://github.com/diaspora/diaspora) ([@joindiaspora](https://twitter.com/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](https://twitter.com/mat_kelcey))
 * [dkmvs](http://dkmvs.com)([@dkmvs_com](https://twitter.com/dkmvs_com))
 * [Dynamic-Bio](http://github.com/jackca/dynamic-bio) ([@janderson](https://twitter.com/janderson))
