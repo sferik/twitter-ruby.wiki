@@ -43,6 +43,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](https://twitter.com/_mm6))
 * [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](https://twitter.com/nswbushfires))
+* [oFulano](http://extrapolo.com) ([@ofulano](https://twitter.com/ofulano))
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
 * [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
 * [Qrait](http://qrait.com) ([@qrait](https://twitter.com/qrait))
