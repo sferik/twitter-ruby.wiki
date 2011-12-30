@@ -62,7 +62,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [twitter2jabber](https://github.com/blackwinter/twitter2jabber) ([@blackwinter221E](https://twitter.com/blackwinter221E))
 * [UnfollowYou](https://github.com/babi4/unfollowyou) ([@UnfollowYou](https://twitter.com/unfollowyou))
 * [Unified Inbox](https://unifiedinbox.com)
-* [Wall of Tweets](http://walloftweets.herokuapp.com/)
+* [Wall of Tweets](http://walloftweets.herokuapp.com/) ([@kimptoc](https://twitter.com/kimptoc))
 * [WeHandledIt](http://wehandledit.com) ([@wehandledit](https://twitter.com/wehandledit))
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](https://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](https://twitter.com/wisdom_of_fans))
