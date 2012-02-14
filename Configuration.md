@@ -1,5 +1,4 @@
-### Global configuration
-
+## Global configuration
 Most examples show global configuration for simplicity:
 ```ruby
 Twitter.configure do |config|
@@ -15,8 +14,7 @@ Subsequent requests can be made, like so:
 Twitter.update("I'm tweeting with @gem!")
 ```
 
-### Non-global configuration
-
+## Non-global configuration
 More advanced users may need to make requests on behalf of multiple users with 
 different OAuth credentials. In this case, you still probably want to specify 
 the `consumer_key` and `consumer_secret` globally (in a Rails application, you 
