@@ -60,6 +60,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](https://twitter.com/_obi))
 * [RigsEnvy](http://www.rigsenvy.com)
 * [Shuffler.fm](http://shuffler.fm)([@shufflerfm](https://twitter.com/shufflerfm))
+* [SolidFavor](https://www.solidfavor.com) ([@SolidFavor](https://twitter.com/solidfavor))
 * [Starcraft II Daily](http://sc2daily.com) ([@sc2daily](https://twitter.com/sc2daily))
 * [StarTakip](http://www.startakip.com/) ([@startakip](https://twitter.com/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](https://twitter.com/stippleit))
