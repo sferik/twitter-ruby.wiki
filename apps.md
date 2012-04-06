@@ -65,6 +65,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Starcraft II Daily](http://sc2daily.com) ([@sc2daily](https://twitter.com/sc2daily))
 * [StarTakip](http://www.startakip.com/) ([@startakip](https://twitter.com/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](https://twitter.com/stippleit))
+* [streets behind](http://streetsbehind.me) ([@streetsbehindme](https://twitter.com/streetsbehindme))
 * [t: A command-line interface for Twitter](https://github.com/sferik/t)
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
@@ -80,4 +81,3 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](https://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](https://twitter.com/wisdom_of_fans))
 * [YourDoku](http://yourdoku.com) ([@yourdoku](https://twitter.com/yourdoku))
-* [streets behind](http://streetsbehind.me) ([@streetsbehindme](https://twitter.com/streetsbehindme))
