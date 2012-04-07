@@ -1,5 +1,6 @@
 ## <a name="global"></a>Global configuration
 Most examples show global configuration for simplicity:
+
 ```ruby
 Twitter.configure do |config|
   config.consumer_key = YOUR_CONSUMER_KEY
