@@ -67,6 +67,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [StarTakip](http://www.startakip.com/) ([@startakip](https://twitter.com/startakip))
 * [Stipple](http://stippleit.com) ([@stippleit](https://twitter.com/stippleit))
 * [streets behind](http://streetsbehind.me) ([@streetsbehindme](https://twitter.com/streetsbehindme))
+* [Studentive](https://studentive.com) ([@studentive](https://twitter.com/studentive))
 * [t: A command-line interface for Twitter](https://github.com/sferik/t)
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
