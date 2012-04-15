@@ -11,6 +11,7 @@ end
 ```
 
 Subsequent requests can be made, like so:
+
 ```ruby
 Twitter.update("I'm tweeting with @gem!")
 ```
@@ -20,6 +21,7 @@ More advanced users may need to make requests on behalf of multiple users with
 different OAuth credentials. In this case, you still probably want to specify 
 the `consumer_key` and `consumer_secret` globally (in a Rails application, you 
 might put this in `config/initiliazers/twitter.rb`):
+
 ```ruby
 Twitter.configure do |config|
   config.consumer_key = YOUR_CONSUMER_KEY
@@ -29,6 +31,7 @@ end
 
 Then, specify the remaining configuration options when initializing a
 `Twitter::Client`:
+
 ```ruby
 @client = Twitter::Client.new(
   :oauth_token => "a user's OAuth token",
@@ -37,12 +40,14 @@ Then, specify the remaining configuration options when initializing a
 ```
 
 You can then make requests as the authenticated user, like so:
+
 ```ruby
 @client.update("Tweeting as the authenticated user!")
 ```
 
 If you prefer, you can specify all configuration options when initializing a
 `Twitter::Client`:
+
 ```ruby
 @client = Twitter::Client.new(
   :consumer_key => "a consumer key",
