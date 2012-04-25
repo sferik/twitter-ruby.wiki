@@ -74,6 +74,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [t: A command-line interface for Twitter](https://github.com/sferik/t)
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
+* [#tweet-a-lot](http://tweet-a-lot.com) ([@tweetalotapp](https://twitter.com/tweetalotapp))
 * [TweetCongress.org](http://tweetcongress.org) ([@tweetcongress](https://twitter.com/tweetcongress))
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](https://twitter.com/tweeterchannels))
 * [Twegather](http://twegather.com) ([@twegather](https://twitter.com/twegather))
