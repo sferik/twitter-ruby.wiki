@@ -58,6 +58,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](https://twitter.com/nswbushfires))
 * [optimeez](http://fr.weboglobin.com) ([@Weboglobin](http://twitter.com/Weboglobin))
 * [oFulano](http://extrapolo.com) ([@ofulano](https://twitter.com/ofulano))
+* [Pealk](http://www.pealk.com) ([@Pealk_](https://twitter.com/Pealk_))
 * [Pocket Hotline](http://www.pockethotline.com) ([@pockethotline](https://twitter.com/pockethotline))
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
 * [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
