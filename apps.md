@@ -40,6 +40,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [GoPollGo](http://gopollgo.com) ([@GoPollGo](https://twitter.com/GoPollGo))
 * [HALL.com](http://hall.com) ([@hall](https://twitter.com/hall))
 * [Hamburg on Ruby](http://hamburg.onruby.de) ([@phoet](https://twitter.com/phoet))
+* [HappyNest](http://www.happy-nest.de) ([@HappyNest2](https://twitter.com/HappyNest2))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](https://twitter.com/ALindeman))
 * [Houdini](http://houdiniapi.com) ([@HoudiniAPI](https://twitter.com/houdiniapi))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](https://twitter.com/ijourney_com))
