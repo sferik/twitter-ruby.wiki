@@ -81,6 +81,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [TweeterChannels](http://www.tweeterchannels.com) ([@tweeterchannels](https://twitter.com/tweeterchannels))
 * [Twegather](http://twegather.com) ([@twegather](https://twitter.com/twegather))
 * [twitter2jabber](https://github.com/blackwinter/twitter2jabber) ([@blackwinter221E](https://twitter.com/blackwinter221E))
+* [Twurly](http://twurly.org/)
 * [Uberblog](https://blog.weltraumschaf.de/)
 * [UnfollowYou](https://github.com/babi4/unfollowyou) ([@UnfollowYou](https://twitter.com/unfollowyou))
 * [Unified Inbox](https://unifiedinbox.com)
