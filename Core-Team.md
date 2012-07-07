@@ -1,0 +1,27 @@
+The Core Team is made up of:
+
+* John Nunemaker ([GitHub](https://github.com/jnunemaker), [Twitter](https://twitter.com/jnunemaker))
+* Wynn Netherland ([GitHub](https://github.com/pengwynn), [Twitter](https://twitter.com/pengwynn))
+* Erik Michaels-Ober ([GitHub](https://github.com/sferik), [Twitter](https://twitter.com/sferik))
+* Steve Richert ([GitHub](https://github.com/laserlemon), [Twitter](https://twitter.com/laserlemon))
+* Ryan Waldron ([GitHub](https://github.com/erebor), [Twitter](https://twitter.com/erebor))
+
+Membership responsibilities include:
+
+* [contributing][] to the library,
+* reviewing [pull requests][],
+* answering questions on the [mailing list][],
+* writing well-tested code,
+* writing documentation,
+* maintaining compatibility with [supported ruby versions][],
+* being an advocate for consumers of the Twitter API,
+* determining the future direction of the library, and
+* nominating members to the Core Team
+
+If you are interested in joining the Core Team, you must first be nominated by an existing member. The best way to be nominated is to start performing some of the responsibilities of a team member. The most straight-forward way to is to start contributing bug fixes and enhancements to the library. It's no coincidence that the existing Core Team is made up of the top [contributors][] to the library. That said, you can become a Core Team member without writing any code. For example, we would love to have a Core Team member who is focused solely on improving the library's documentation or someone who consistently provides great answers on the [mailing list][].
+
+[contributing]: https://github.com/sferik/twitter#contributing
+[pull requests]: https://github.com/sferik/twitter/pulls
+[mailing list]: https://groups.google.com/group/ruby-twitter-gem
+[supported ruby versions]: https://github.com/sferik/twitter#supported-ruby-versions
+[contributors]: https://github.com/sferik/twitter/graphs/contributors
