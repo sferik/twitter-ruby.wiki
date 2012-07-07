@@ -1,6 +1,3 @@
-Apps
-====
-
 Does your app use the twitter gem? Add it to the list below! (Please maintain alphabetical order.)
 
 * [#BKME](http://bkme.org)
