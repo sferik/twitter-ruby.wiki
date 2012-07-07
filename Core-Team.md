@@ -10,18 +10,19 @@ Membership responsibilities include:
 
 * [contributing][] to the library,
 * reviewing [pull requests][],
-* answering questions on the [mailing list][],
+* answering questions on the [mailing list][] and [Stack Overflow]
 * writing well-tested code,
 * writing documentation,
 * maintaining compatibility with [supported ruby versions][],
 * being an advocate for consumers of the Twitter API,
 * determining the future direction of the library, and
-* nominating members to the Core Team
+* nominating members to the Core Team.
 
 If you are interested in joining the Core Team, you must first be nominated by an existing member. The best way to be nominated is to start performing some of the responsibilities of a team member. The most straight-forward way to is to start contributing bug fixes and enhancements to the library. It's no coincidence that the existing Core Team is made up of the top [contributors][] to the library. That said, you can become a Core Team member without writing any code. For example, we would love to have a Core Team member who is focused solely on improving the library's documentation or someone who consistently provides great answers on the [mailing list][].
 
 [contributing]: https://github.com/sferik/twitter#contributing
 [pull requests]: https://github.com/sferik/twitter/pulls
 [mailing list]: https://groups.google.com/group/ruby-twitter-gem
+[stack overflow]: http://stackoverflow.com/questions/tagged/twitter-gem
 [supported ruby versions]: https://github.com/sferik/twitter#supported-ruby-versions
 [contributors]: https://github.com/sferik/twitter/graphs/contributors
