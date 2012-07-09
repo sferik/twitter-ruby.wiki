@@ -1,10 +1,11 @@
-The Core Team is made up of:
+The Core Team is:
 
 * John Nunemaker ([GitHub](https://github.com/jnunemaker), [Twitter](https://twitter.com/jnunemaker))
 * Wynn Netherland ([GitHub](https://github.com/pengwynn), [Twitter](https://twitter.com/pengwynn))
 * Erik Michaels-Ober ([GitHub](https://github.com/sferik), [Twitter](https://twitter.com/sferik))
 * Steve Richert ([GitHub](https://github.com/laserlemon), [Twitter](https://twitter.com/laserlemon))
 * Ryan Waldron ([GitHub](https://github.com/erebor), [Twitter](https://twitter.com/erebor))
+* Steve Agalloco ([GitHub](https://github.com/spagalloco), [Twitter](https://twitter.com/anno))
 
 Membership responsibilities include:
 
