@@ -13,7 +13,7 @@ One major goal of this library is to be a comprehensive and up-to-date wrapper f
 * Subscribing to [announcements][]
 * Participating in [discussions][]
 
-[twitterapi]: https://twitter.com/twitterapi
+[@twitterapi]: https://twitter.com/twitterapi
 [announcements]: https://dev.twitter.com/blog/category/announcements
 [discussions]: https://dev.twitter.com/discussions
 
