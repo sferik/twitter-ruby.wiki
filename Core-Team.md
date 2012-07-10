@@ -23,6 +23,7 @@ Other membership responsibilities include:
 * reviewing [pull requests][],
 * answering questions on the [mailing list][] and [Stack Overflow]
 * writing documentation,
+* updating the [`CHANGELOG`][]
 * maintaining compatibility with [supported ruby versions][],
 * being an advocate for consumers of the Twitter API,
 * determining the future direction of the library, and
@@ -32,6 +33,7 @@ Other membership responsibilities include:
 [pull requests]: https://github.com/sferik/twitter/pulls
 [mailing list]: https://groups.google.com/group/ruby-twitter-gem
 [stack overflow]: http://stackoverflow.com/questions/tagged/twitter-gem
+[changelog]: https://github.com/sferik/twitter/blob/master/CHANGELOG.md
 [supported ruby versions]: https://github.com/sferik/twitter#supported-ruby-versions
 [contributors]: https://github.com/sferik/twitter/graphs/contributors
 
