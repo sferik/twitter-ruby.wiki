@@ -33,7 +33,7 @@ Other membership responsibilities include:
 [pull requests]: https://github.com/sferik/twitter/pulls
 [mailing list]: https://groups.google.com/group/ruby-twitter-gem
 [stack overflow]: http://stackoverflow.com/questions/tagged/twitter-gem
-[changelog]: https://github.com/sferik/twitter/blob/master/CHANGELOG.md
+[`changelog`]: https://github.com/sferik/twitter/blob/master/CHANGELOG.md
 [supported ruby versions]: https://github.com/sferik/twitter#supported-ruby-versions
 [contributors]: https://github.com/sferik/twitter/graphs/contributors
 
