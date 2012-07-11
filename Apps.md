@@ -14,6 +14,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Brevidy](http://brevidy.com) ([@brevidy](https://twitter.com/brevidy))
 * [buffero.me](http://buffero.me) ([@buffero_me](https://twitter.com/buffero_me))
 * [camelcamelcamel](http://camelcamelcamel.com) ([@camelcamelcamel](https://twitter.com/camelcamelcamel))
+* [Captain Up](http://captainup.com)
 * [CareerFoo](https://careerfoo.com) ([@CareerFoo](https://twitter.com/careerfoo))
 * [chirpstats](http://chirpstats.com/) ([@chirpstats](https://twitter.com/chirpstats))
 * [Claritty](http://claritty.com/) ([@clarittyapp](https://twitter.com/clarittyapp))
