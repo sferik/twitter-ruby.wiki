@@ -64,6 +64,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
 * [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
 * [Qrait](http://qrait.com) ([@qrait](https://twitter.com/qrait))
+* [QuestStart](http://www.queststart.com) ([@DragonStarWebDesign](https://twitter.com/dragonstarwebdesign))
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](https://twitter.com/_obi))
 * [RigsEnvy](http://www.rigsenvy.com)
 * [Shuffler.fm](http://shuffler.fm)([@shufflerfm](https://twitter.com/shufflerfm))
