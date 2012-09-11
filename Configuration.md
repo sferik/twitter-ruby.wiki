@@ -20,7 +20,7 @@ Twitter.update("I'm tweeting with @gem!")
 More advanced users may need to make requests on behalf of multiple users with 
 different OAuth credentials. In this case, you still probably want to specify 
 the `consumer_key` and `consumer_secret` globally (in a Rails application, you 
-might put this in `config/initiliazers/twitter.rb`):
+might put this in `config/initializers/twitter.rb`):
 
 ```ruby
 Twitter.configure do |config|
