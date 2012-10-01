@@ -45,6 +45,7 @@ Does your app use the twitter gem? Add it to the list below! (Please maintain al
 * [Ijourney](http://ijourney.com) ([@ijourney_com](https://twitter.com/ijourney_com))
 * [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](https://twitter.com/imkermarkt))
 * [InfraJobsHQ](http://infrajobshq.com) ([@infrajobshq](https://twitter.com/infrajobshq))
+* [Insightpool](http://insightpool.com) ([@insightpoolhq](https://twitter.com/insightpoolhq))
 * [Jellibug](http://jellibug.com) ([@jellibughq](https://twitter.com/jellibughq))
 * [Kirio](http://kir.io) ([@kirioapp](https://twitter.com/kirioapp))
 * [KrasMall](http://krasmall.ru) ([@krasmall](https://twitter.com/krasmall))
