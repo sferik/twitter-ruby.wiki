@@ -1,4 +1,6 @@
-Does your app use the twitter gem? Add it to the list below! (Please maintain alphabetical order.)
+This is a wiki of apps that use the `twitter` gem.
+
+Does your app use the `twitter` gem? Add it to the list below! (Please maintain alphabetical order.)
 
 * [#BKME](http://bkme.org)
 * [20 Suggestions](http://20suggestions.com)
