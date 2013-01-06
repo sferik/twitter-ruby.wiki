@@ -69,6 +69,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
 * [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
 * [Qrait](http://qrait.com) ([@qrait](https://twitter.com/qrait))
+* [Qiita](http://qiita.com/) ([@Qiita_jp](https://twitter.com/Qiita_jp))
 * [QuestStart](http://www.queststart.com) ([@QuestStart](https://twitter.com/queststart))
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](https://twitter.com/_obi))
 * [RigsEnvy](http://www.rigsenvy.com)
