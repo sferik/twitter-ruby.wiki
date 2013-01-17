@@ -45,6 +45,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [HappyNest](http://www.happy-nest.de) ([@HappyNest2](https://twitter.com/HappyNest2))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](https://twitter.com/ALindeman))
 * [Houdini](http://houdiniapi.com) ([@HoudiniAPI](https://twitter.com/houdiniapi))
+* [HummingNow](http://hummingnow.com) ([@kimptoc](https://twitter.com/kimptoc))
 * [Ijourney](http://ijourney.com) ([@ijourney_com](https://twitter.com/ijourney_com))
 * [Imkermarkt](http://www.imkermarkt.de) ([@imkermarkt](https://twitter.com/imkermarkt))
 * [InfraJobsHQ](http://infrajobshq.com) ([@infrajobshq](https://twitter.com/infrajobshq))
