@@ -55,6 +55,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [KrasMall](http://krasmall.ru) ([@krasmall](https://twitter.com/krasmall))
 * [Let It Cast](https://letitcast.com)
 * [Lexim](http://www.lexim.com.au) ([@lexim](https://twitter.com/lexim))
+* [Maaya](http://www.maaya.com)
 * [MileyCyrus.com](http://mileycyruys.com) ([@mileycyrus](https://twitter.com/mileycyrus))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](https://twitter.com/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](https://twitter.com/Roy_man))
