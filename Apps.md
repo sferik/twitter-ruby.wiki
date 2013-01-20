@@ -59,6 +59,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [MileyCyrus.com](http://mileycyruys.com) ([@mileycyrus](https://twitter.com/mileycyrus))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](https://twitter.com/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](https://twitter.com/Roy_man))
+* [Mqtt-to-Twitter daemon](https://github.com/bluewindthings/mqtt-to-twitter-daemon) ([@BluewindThings](https://github.com/bluewindthings)) 
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](https://twitter.com/_mm6))
 * [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [MyFollowerList](http://myfollowerlist.com) ([@MyFollowerList](https://twitter.com/myfollowerlist))
