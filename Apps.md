@@ -76,6 +76,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Qrait](http://qrait.com) ([@qrait](https://twitter.com/qrait))
 * [QuestStart](http://www.queststart.com) ([@QuestStart](https://twitter.com/queststart))
 * [Ragios: Saint Ruby](https://github.com/obi-a/Ragios) ([@_obi](https://twitter.com/_obi))
+* [Relentless Reverie](http://relentlessreverie.com) ([@ReveriePodcast](http://twitter.com/reveriepodcast))
 * [RigsEnvy](http://www.rigsenvy.com)
 * [Shuffler.fm](http://shuffler.fm)([@shufflerfm](https://twitter.com/shufflerfm))
 * [SolidFavor](https://www.solidfavor.com) ([@SolidFavor](https://twitter.com/solidfavor))
