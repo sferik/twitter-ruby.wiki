@@ -33,7 +33,7 @@ Then, specify the remaining configuration options when initializing a
 `Twitter::Client`:
 
 ```ruby
-@client = Twitter::Client.new(
+client = Twitter::Client.new(
   :oauth_token => "a user's OAuth token",
   :oauth_token_secret => "a user's OAuth secret"
 )
@@ -42,14 +42,14 @@ Then, specify the remaining configuration options when initializing a
 You can then make requests as the authenticated user, like so:
 
 ```ruby
-@client.update("Tweeting as the authenticated user!")
+client.update("Tweeting as the authenticated user!")
 ```
 
 If you prefer, you can specify all configuration options when initializing a
 `Twitter::Client`:
 
 ```ruby
-@client = Twitter::Client.new(
+client = Twitter::Client.new(
   :consumer_key => "a consumer key",
   :consumer_secret => "a consumer secret",
   :oauth_token => "a user's OAuth token",
