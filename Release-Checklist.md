@@ -1,4 +1,4 @@
-Shipping a release is easy. There's a rake task: `rake release`, which will create a new tag, push it to GitHub, build a gem and then push it to RubyGems.org. **WOAH THERE, COWBOY**. Before you run that task, there are a few things to check:
+Shipping a release is easy. There's a rake task: `rake release`, which will create a new tag, push it to GitHub, build a gem and then push it to RubyGems.org. **BUT** before you run that task, there are a few things to check:
 
 * Are there any open [issues](https://github.com/sferik/twitter/issues) or [pull requests](https://github.com/sferik/twitter/pulls)?
 * Are all the intended changes committed and merged into master?
