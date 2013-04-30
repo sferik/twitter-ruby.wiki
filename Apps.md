@@ -108,3 +108,4 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](https://twitter.com/wickedwxbot))
 * [Wisdom of Fans](http://wisdom-of-fans.com) ([@wisdom_of_fans](https://twitter.com/wisdom_of_fans))
 * [YourDoku](http://yourdoku.com) ([@yourdoku](https://twitter.com/yourdoku))
+* [WhichCollege.NET] (http://www.whichcollege.net) ([@chengyutv] (https://twitter.com/chengyutv))
