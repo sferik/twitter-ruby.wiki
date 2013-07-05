@@ -62,6 +62,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Maaya](http://www.maaya.com)
 * [Magnum Opus Orchestra Auditions](http://mag.numop.us) ([@opusauditions](https://twitter.com/opusauditions))
 * [Maven Repository](http://maven-repository.com) ([@mavenrepository](https://twitter.com/mavenrepository))
+* [Meevl](http://meevl.com) ([@meevltweets](https://twitter.com/meevltweets))
 * [MileyCyrus.com](http://mileycyruys.com) ([@mileycyrus](https://twitter.com/mileycyrus))
 * [MTBcalendar](http://www.mtbcalendar.com) ([@mtbcalendar](https://twitter.com/mtbcalendar))
 * [Muhadib Octopus Oracle](http://www.muhadib.com) ([@Roy_Man](https://twitter.com/Roy_man))
