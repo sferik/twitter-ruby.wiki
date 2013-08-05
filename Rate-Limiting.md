@@ -1,6 +1,8 @@
 Here's an example of how to handle rate limits:
 
 ```ruby
+require 'twitter'
+
 MAX_ATTEMPTS = 3
 num_attempts = 0
 begin
