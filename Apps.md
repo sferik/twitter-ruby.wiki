@@ -99,6 +99,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [streets behind](http://streetsbehind.me) ([@streetsbehindme](https://twitter.com/streetsbehindme))
 * [Studentive](https://studentive.com) ([@studentive](https://twitter.com/studentive))
 * [t: A command-line interface for Twitter](https://github.com/sferik/t)
+* [The Whale Museum](https://twitter.com/TheWhaleMuseum)
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
 * [#tweet-a-lot](http://tweet-a-lot.com) ([@tweetalotapp](https://twitter.com/tweetalotapp))
