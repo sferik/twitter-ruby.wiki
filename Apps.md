@@ -113,6 +113,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Uberblog](https://blog.weltraumschaf.de/)
 * [UnfollowYou](https://github.com/babi4/unfollowyou) ([@UnfollowYou](https://twitter.com/unfollowyou))
 * [Unified Inbox](https://unifiedinbox.com)
+* [Waytag](http://waytag.ru/) ([@Ulway](https://twitter.com/ulway), [@Chebway](https://twitter.com/chebway))
 * [Wall of Tweets](http://walloftweets.herokuapp.com/) ([@kimptoc](https://twitter.com/kimptoc))
 * [WeHandledIt](http://wehandledit.com) ([@wehandledit](https://twitter.com/wehandledit))
 * [wickedwx](http://wickedwx.com) ([@wickedwxbot](https://twitter.com/wickedwxbot))
