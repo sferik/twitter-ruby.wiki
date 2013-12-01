@@ -1,13 +1,16 @@
 The Core Team is:
 
-* John Nunemaker ([GitHub](https://github.com/jnunemaker), [Twitter](https://twitter.com/jnunemaker))
-* Wynn Netherland ([GitHub](https://github.com/pengwynn), [Twitter](https://twitter.com/pengwynn))
 * Erik Michaels-Ober ([GitHub](https://github.com/sferik), [Twitter](https://twitter.com/sferik))
-* Steve Richert ([GitHub](https://github.com/laserlemon), [Twitter](https://twitter.com/laserlemon))
-* Ryan Waldron ([GitHub](https://github.com/erebor), [Twitter](https://twitter.com/erebor))
 * Steve Agalloco ([GitHub](https://github.com/spagalloco), [Twitter](https://twitter.com/anno))
 
-One major goal of this library is to be a comprehensive and up-to-date wrapper for the Twitter REST API. As such, team members are expected to monitor changes to the API by:
+Core Team Alumni:
+
+* John Nunemaker ([GitHub](https://github.com/jnunemaker), [Twitter](https://twitter.com/jnunemaker))
+* Wynn Netherland ([GitHub](https://github.com/pengwynn), [Twitter](https://twitter.com/pengwynn))
+* Steve Richert ([GitHub](https://github.com/laserlemon), [Twitter](https://twitter.com/laserlemon))
+* Ryan Waldron ([GitHub](https://github.com/erebor), [Twitter](https://twitter.com/erebor))
+
+One major goal of this library is to be a comprehensive and up-to-date wrapper for the Twitter API. As such, team members are expected to monitor changes to the Twitter API by:
 
 * Following [@twitterapi][]
 * Subscribing to [announcements][]
