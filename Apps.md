@@ -60,6 +60,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [KrasMall](http://krasmall.ru) ([@krasmall](https://twitter.com/krasmall))
 * [Let It Cast](https://letitcast.com)
 * [Lexim](http://www.lexim.com.au) ([@lexim](https://twitter.com/lexim))
+* [Little-Corner](https://github.com/JamesChevalier/Little-Corner)
 * [Maaya](http://www.maaya.com)
 * [Magnum Opus Orchestra Auditions](http://mag.numop.us) ([@opusauditions](https://twitter.com/opusauditions))
 * [Maven Repository](http://maven-repository.com) ([@mavenrepository](https://twitter.com/mavenrepository))
