@@ -2,7 +2,7 @@ This is a wiki of apps that use the `twitter` gem.
 
 Does your app use the `twitter` gem? Add it to the list below! (Please maintain alphabetical order.)
 
-* [41studio](http://www.41studio.com)
+* [41studio](http://www.41studio.com)([@41studio](https://twitter.com/41studio))
 * [#BKME](http://bkme.org)
 * [20 Suggestions](http://20suggestions.com)
 * [140 Proof](http://www.140proof.com) ([@140proofads](https://twitter.com/140proofads))
