@@ -101,6 +101,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [streets behind](http://streetsbehind.me) ([@streetsbehindme](https://twitter.com/streetsbehindme))
 * [Studentive](https://studentive.com) ([@studentive](https://twitter.com/studentive))
 * [t: A command-line interface for Twitter](https://github.com/sferik/t)
+* [TeamMate](http://teammatehq.com)([@teammatehq](https://twitter.com/teammatehq))
 * [The Whale Museum](https://twitter.com/TheWhaleMuseum)
 * [tinyGive](https://tinygive.com/) ([@tinygive](https://twitter.com/tinygive))
 * [To The Void: Secret Keeper](http://tothevoid.com)([@tothevoidcom](https://twitter.com/tothevoidcom))
