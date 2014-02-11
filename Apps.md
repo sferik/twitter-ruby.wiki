@@ -13,6 +13,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Auto Climbing Tips](https://github.com/jms301/auto-climb-tips) ([@autoclimbingtip](https://twitter.com/autoclimbingtip))
 * [Awesome Idea](http://aweso.me/idea) ([@awesomeideabot](https://twitter.com/awesomeideabot))
 * [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](https://twitter.com/tatejohnson))
+* [Brndstr.com](http://brndstr.com/) ([@Brndstr](https://twitter.com/Brndstr))
 * [BoaJobs.com - job site](http://www.boajobs.com/) ([@boajobs](https://twitter.com/boajobs))
 * [BoxRockit](http://boxrockit.com) ([@boxrockit](https://twitter.com/boxrockit))
 * [Brevidy](http://brevidy.com) ([@brevidy](https://twitter.com/brevidy))
