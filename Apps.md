@@ -97,6 +97,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [ShelfLife](http://www.shelflife.net) ([@ShelfLifeX](https://twitter.com/ShelfLifeX))
 * [ShouldIFollow](http://www.shouldifollow.com/)
 * [Shuffler.fm](http://shuffler.fm) ([@shufflerfm](https://twitter.com/shufflerfm))
+* [Sociack](https://www.sociack.com) ([@Sociack](https://twitter.com/sociack))
 * [SolidFavor](https://www.solidfavor.com) ([@SolidFavor](https://twitter.com/solidfavor))
 * [StarCraft II Daily](http://sc2daily.com) ([@sc2daily](https://twitter.com/sc2daily))
 * [StarTakip](http://www.startakip.com/) ([@startakip](https://twitter.com/startakip))
