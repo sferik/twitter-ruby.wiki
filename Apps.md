@@ -93,6 +93,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Raj-RoR](http://tech-brains.blogspot.in) ([@raj_abc38](https://twitter.com/raj_abc38))
 * [Relentless Reverie](http://relentlessreverie.com) ([@ReveriePodcast](http://twitter.com/reveriepodcast))
 * [RigsEnvy](http://www.rigsenvy.com)
+* [rsstweet](http://bitbucket.org/edogawaconan/rsstweet)
 * [ServiceRage](http://www.servicerage.com) ([@ServiceRagecom](https://twitter.com/ServiceRagecom))
 * [Sharypic](https://www.sharypic.com) ([@Sharypic](https://twitter.com/Sharypic))
 * [ShelfLife](http://www.shelflife.net) ([@ShelfLifeX](https://twitter.com/ShelfLifeX))
