@@ -48,6 +48,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [FreshGigs.ca](http://www.freshgigs.ca) ([@FreshGigsca](https://twitter.com/FreshGigsca))
 * [GoPollGo](http://gopollgo.com) ([@GoPollGo](https://twitter.com/GoPollGo))
 * [HALL.com](http://hall.com) ([@hall](https://twitter.com/hall))
+* [Hackin.at](http://hackin.at) ([@hackin_at](https://twitter.com/hackin_at))
 * [Hamburg on Ruby](http://hamburg.onruby.de) ([@phoet](https://twitter.com/phoet))
 * [HappinessBot](https://github.com/coreyhaines/happinessbot) ([@happiness2_u_7](https://twitter.com/happiness2_u_7))
 * [HappyNest](http://www.happy-nest.de) ([@HappyNest2](https://twitter.com/HappyNest2))
