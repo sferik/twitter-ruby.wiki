@@ -37,6 +37,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [dkmvs](http://dkmvs.com)([@dkmvs_com](https://twitter.com/dkmvs_com))
 * [Dynamic-Bio](http://github.com/jackca/dynamic-bio) ([@janderson](https://twitter.com/janderson))
 * [Echosphr](http://www.echosphr.com) ([@echosphr](https://twitter.com/echosphr))
+* [EdgeTheory](http://edgetheory.com) ([@edge_theory](https://twitter.com/edge_theory))
 * [Elxn41.ca](http://www.elxn41.ca) ([@cbrulak](https://twitter.com/cbrulak))
 * [Emailium](http://emailium.com) ([@emailium](https://twitter.com/emailium))
 * [EncontreSeuPacote](http://www.encontreseupacote.com.br) ([@encontrepacote](https://twitter.com/encontrepacote))
