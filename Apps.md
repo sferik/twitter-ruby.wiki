@@ -54,6 +54,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [HappinessBot](https://github.com/coreyhaines/happinessbot) ([@happiness2_u_7](https://twitter.com/happiness2_u_7))
 * [HappyNest](http://www.happy-nest.de) ([@HappyNest2](https://twitter.com/HappyNest2))
 * [Happy Tags](http://happytags.heroku.com) ([@ALindeman](https://twitter.com/ALindeman))
+* [Hashtag-O-Matic] ([@hashtagomatic](https://twitter.com/hashtagomatic))
 * [Healthy Lemur](http://www.healthylemur.com) ([@lsanza](https://twitter.com/lsanza))
 * [Houdini](http://houdiniapi.com) ([@HoudiniAPI](https://twitter.com/houdiniapi))
 * [HummingNow](http://hummingnow.com) ([@kimptoc](https://twitter.com/kimptoc))
