@@ -10,7 +10,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Api Market](http://www.api-market.net) ([@apimarket1](https://twitter.com/apimarket1))
 * [Apptopia](http://www.apptopia.com) ([@apptopia](https://twitter.com/apptopia))
 * [Atomic Leagues](http://www.atomicleagues.com) ([@atomicleagues](https://twitter.com/atomicleagues))
-* [Audienti](https://audienti.com) ([@weareaudienti]
+* [Audienti](https://audienti.com) ([@weareaudienti](https://twitter.com/weareaudienti))
 * [Auto Climbing Tips](https://github.com/jms301/auto-climb-tips) ([@autoclimbingtip](https://twitter.com/autoclimbingtip))
 * [Awesome Idea](http://aweso.me/idea) ([@awesomeideabot](https://twitter.com/awesomeideabot))
 * [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](https://twitter.com/tatejohnson))
