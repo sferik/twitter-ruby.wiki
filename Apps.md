@@ -35,6 +35,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Diaspora](https://github.com/diaspora/diaspora) ([@joindiaspora](https://twitter.com/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](https://twitter.com/mat_kelcey))
 * [dkmvs](http://dkmvs.com)([@dkmvs_com](https://twitter.com/dkmvs_com))
+* [dumeter.net](https://dumeter.net)([@hageltech](https://twitter.com/hageltech))
 * [Dynamic-Bio](http://github.com/jackca/dynamic-bio) ([@janderson](https://twitter.com/janderson))
 * [Echosphr](http://www.echosphr.com) ([@echosphr](https://twitter.com/echosphr))
 * [EdgeTheory](http://edgetheory.com) ([@edge_theory](https://twitter.com/edge_theory))
