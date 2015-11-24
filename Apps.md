@@ -83,6 +83,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [murlsh](http://github.com/mmb/murlsh) ([@_mm6](https://twitter.com/_mm6))
 * [mytbot](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [MyFollowerList](http://myfollowerlist.com) ([@MyFollowerList](https://twitter.com/myfollowerlist))
+* [Netshow.me](https://netshow.me) ([@netshowme](https://twitter.com/netshowme))
 * [NeuFit](http://www.neufit.com)([@NeuFit](https://twitter.com/neufit))
 * [NovelsOnLocation.com](http://novelsonlocation.com/) ([@NovelsOnLoc](https://twitter.com/NovelsOnLoc))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](https://twitter.com/nswbushfires))
