@@ -105,6 +105,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [RigsEnvy](http://www.rigsenvy.com)
 * [rsstweet](http://bitbucket.org/edogawaconan/rsstweet) ([@edogawa_c](https://twitter.com/edogawa_c))
 * [ServiceRage](http://www.servicerage.com) ([@ServiceRagecom](https://twitter.com/ServiceRagecom))
+* [Shakespeare400](http://www.shakespeare400.org) ([@s400events](https://twitter.com/s400events))
 * [Sharypic](https://www.sharypic.com) ([@Sharypic](https://twitter.com/Sharypic))
 * [ShelfLife](http://www.shelflife.net) ([@ShelfLifeX](https://twitter.com/ShelfLifeX))
 * [ShouldIFollow](http://www.shouldifollow.com/)
