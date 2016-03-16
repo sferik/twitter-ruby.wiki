@@ -4,6 +4,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 
 * [#BKME](http://bkme.org)
 * [#MyTwitter](http://mytwitterapp.herokuapp.com/tweets) ([@peterortiz82](https://twitter.com/peterortiz82))
+* [1001tweets](http://www.1001tweets.com/) ([@camilleroux](https://twitter.com/camilleroux))
 * [20 Suggestions](http://20suggestions.com)
 * [41studio](http://www.41studio.com) ([@41studio](https://twitter.com/41studio))
 * [140 Proof](http://www.140proof.com) ([@140proofads](https://twitter.com/140proofads))
