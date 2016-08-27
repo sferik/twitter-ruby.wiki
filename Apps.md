@@ -51,6 +51,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [Forkk](http://forkk.us) ([@forkkus](https://twitter.com/forkkus))
 * [FreshGigs.ca](http://www.freshgigs.ca) ([@FreshGigsca](https://twitter.com/FreshGigsca))
+* [GoldenBoughBot](http://www.januskadesign.com)([@GoldenBoughBot](https://twitter.com/GoldenBoughBot))
 * [GoPollGo](http://gopollgo.com) ([@GoPollGo](https://twitter.com/GoPollGo))
 * [HALL.com](http://hall.com) ([@hall](https://twitter.com/hall))
 * [Hackin.at](http://hackin.at) ([@hackin_at](https://twitter.com/hackin_at))
