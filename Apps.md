@@ -95,6 +95,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [oFulano](http://extrapolo.com) ([@ofulano](https://twitter.com/ofulano))
 * [Pealk](http://www.pealk.com) ([@Pealk_](https://twitter.com/Pealk_))
 * [Pocket Hotline](http://www.pockethotline.com) ([@pockethotline](https://twitter.com/pockethotline))
+* [Podigee](https://www.podigee.com) ([@podigee](https://twitter.com/podigee))
 * [PressDoc](http://pressdoc.com) ([@pressdoc](https://twitter.com/pressdoc))
 * [Psychologue.pro](http://psychologue.pro) ([@psychologue_pro](https://twitter.com/psychologue_pro))
 * [Qiita](http://qiita.com/) ([@Qiita_jp](https://twitter.com/Qiita_jp))
