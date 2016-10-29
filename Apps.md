@@ -129,6 +129,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [The Whale Museum](https://twitter.com/TheWhaleMuseum)
 * [tinyGive](https://tinygive.com/) ([@tinygive](https://twitter.com/tinygive))
 * [TinyTorch](http://www.tinytorch.com/) ([@tinytorch](https://twitter.com/tinytorch))
+* [Tiposaurus](http://www.tiposaurus.co.uk) ([@tiposaurus](https://twitter.com/tiposaurus))
 * [To The Void: Secret Keeper](http://tothevoid.com)([@tothevoidcom](https://twitter.com/tothevoidcom))
 * [TownMotion](http://www.townmotion.com) ([@townmotion](https://twitter.com/townmotion))
 * [Twat](http://github.com/richoH/twat) ([@rich0H](https://twitter.com/rich0H))
