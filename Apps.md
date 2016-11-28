@@ -17,6 +17,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Aviary](https://github.com/tatey/aviary) ([@tatejohnson](https://twitter.com/tatejohnson))
 * [Brndstr.com](http://brndstr.com/) ([@Brndstr](https://twitter.com/Brndstr))
 * [BoaJobs.com - job site](http://www.boajobs.com/) ([@boajobs](https://twitter.com/boajobs))
+* [Bob! Dépannage](https://www.bobdepannage.fr/) ([@bobdepannage](https://twitter.com/bobdepannage))
 * [BoxRockit](http://boxrockit.com) ([@boxrockit](https://twitter.com/boxrockit))
 * [Brevidy](http://brevidy.com) ([@brevidy](https://twitter.com/brevidy))
 * [BR290](http://br290.com) ([@gccostabr](https://twitter.com/gccostabr))
