@@ -31,6 +31,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Claritty](http://claritty.com/) ([@clarittyapp](https://twitter.com/clarittyapp))
 * [Coffee Bean Technology](http://www.coffeebeantech.com) ([@coffeebeantech](https://twitter.com/coffeebeantech))
 * [ConPong](http://conpong.com) ([@conpong](https://twitter.com/conpong))
+* [ContenidoBoe](http://contenido-boe.es) ([@ContenidoBoe](https://twitter.com/contenidoboe))
 * [Comedy.com](http://www.comedy.com) ([@Comedycom](http://www.facebook.com/comedydotcom))
 * [CoshxLabs](http://coshx.com/) ([@coshxlabs](https://twitter.com/coshxlabs))
 * [CrowdSaysWhat?](http://crowdsayswhat.com) ([@thinkfuture](https://twitter.com/thinkfuture))
