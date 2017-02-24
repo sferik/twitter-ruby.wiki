@@ -93,6 +93,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [NeuFit](http://www.neufit.com)([@NeuFit](https://twitter.com/neufit))
 * [NovelsOnLocation.com](http://novelsonlocation.com/) ([@NovelsOnLoc](https://twitter.com/NovelsOnLoc))
 * [nswbushfires](https://github.com/auxesis/nswbushfires) ([@nswbushfires](https://twitter.com/nswbushfires))
+* [OLIO](https://olioex.com) ([@WhatsOnOlio](https://twitter.com/WhatsOnOlio))
 * [optimeez](http://fr.weboglobin.com) ([@Weboglobin](http://twitter.com/Weboglobin))
 * [oFulano](http://extrapolo.com) ([@ofulano](https://twitter.com/ofulano))
 * [Pealk](http://www.pealk.com) ([@Pealk_](https://twitter.com/Pealk_))
