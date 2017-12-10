@@ -28,6 +28,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [camelcamelcamel](http://camelcamelcamel.com) ([@camelcamelcamel](https://twitter.com/camelcamelcamel))
 * [Captain Up](http://captainup.com)
 * [CareerFoo](https://careerfoo.com) ([@CareerFoo](https://twitter.com/careerfoo))
+* [CategorizedTweets](http://categorizedtweets.com)
 * [Checkzilla](https://github.com/mickey/checkzilla)
 * [Chirpify](https://www.chirpify.com/) ([@chirpify](https://twitter.com/chirpify))
 * [chirpstats](http://chirpstats.com/) ([@chirpstats](https://twitter.com/chirpstats))
