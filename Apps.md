@@ -40,6 +40,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [CoshxLabs](http://coshx.com/) ([@coshxlabs](https://twitter.com/coshxlabs))
 * [CrowdSaysWhat?](http://crowdsayswhat.com) ([@thinkfuture](https://twitter.com/thinkfuture))
 * [Danske Politikere](http://www.danskepolitikere.dk) ([@politikere](https://twitter.com/politikere))
+* [dev.to](https://dev.to/)([@thepracticaldev](https://twitter.com/thepracticaldev))
 * [Diaspora](https://github.com/diaspora/diaspora) ([@joindiaspora](https://twitter.com/joindiaspora))
 * [diy machine learning twitter client](https://github.com/matpalm/diy_twitter_client) ([@mat_kelcey](https://twitter.com/mat_kelcey))
 * [dkmvs](http://dkmvs.com)([@dkmvs_com](https://twitter.com/dkmvs_com))
