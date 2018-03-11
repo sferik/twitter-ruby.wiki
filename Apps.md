@@ -3,6 +3,7 @@ This is a wiki of apps that use the `twitter` gem.
 Does your app use the `twitter` gem? Add it to the list below! (Please maintain alphabetical order.)
 
 * [#BKME](http://bkme.org)
+* [#DemoTwitter](https://demotwitter.herokuapp.com/tweets) ([@UnworthyRene](https://twitter.com/UnworthyRene))
 * [#MyTwitter](http://mytwitterapp.herokuapp.com/tweets) ([@peterortiz82](https://twitter.com/peterortiz82))
 * [1001tweets](http://www.1001tweets.com/) ([@camilleroux](https://twitter.com/camilleroux))
 * [20 Suggestions](http://20suggestions.com)
