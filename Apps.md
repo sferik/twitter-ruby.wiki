@@ -22,6 +22,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Bob! Dépannage](https://www.bobdepannage.fr/) ([@bobdepannage](https://twitter.com/bobdepannage))
 * [Bounce Plan](https://bounceplan.com/) ([@bounceplan](https://twitter.com/bounceplan))
 * [BoxRockit](http://boxrockit.com) ([@boxrockit](https://twitter.com/boxrockit))
+* [Boxing-Calendar](http://boxing-calendar.com) ([@BoxingCalendar](https://twitter.com/BoxingCalendar))
 * [Brevidy](http://brevidy.com) ([@brevidy](https://twitter.com/brevidy))
 * [Brndstr.com](http://brndstr.com/) ([@Brndstr](https://twitter.com/Brndstr))
 * [BR290](http://br290.com) ([@gccostabr](https://twitter.com/gccostabr))
