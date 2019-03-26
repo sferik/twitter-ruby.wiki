@@ -57,6 +57,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [EncontreSeuPacote](http://www.encontreseupacote.com.br) ([@encontrepacote](https://twitter.com/encontrepacote))
 * [Evestify](http://evestify.com) 
 * [Favstar.fm](http://favstar.fm) ([@favstar](https://twitter.com/favstar))
+* [Flagit](https://github.com/lelogrott/flagit) ([@lelogrott](https://twitter.com/lelogrott))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](https://twitter.com/flowtown))
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
 * [Forkk](http://forkk.us) ([@forkkus](https://twitter.com/forkkus))
