@@ -60,6 +60,7 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [Flagit](https://github.com/lelogrott/flagit) ([@lelogrott](https://twitter.com/lelogrott))
 * [Flowtown](http://www.flowtown.com) ([@flowtown](https://twitter.com/flowtown))
 * [Follaback](http://www.corifone.com/ruby-applications.html) ([@c0ri](https://twitter.com/c0ri))
+* [For A Piece](https://www.forapiece.com/?ref=gittwitter) ([@forapiece](https://twitter.com/ForAPiece))
 * [Forkk](http://forkk.us) ([@forkkus](https://twitter.com/forkkus))
 * [FreshGigs.ca](http://www.freshgigs.ca) ([@FreshGigsca](https://twitter.com/FreshGigsca))
 * [GoldenBoughBot](http://www.januskadesign.com)([@GoldenBoughBot](https://twitter.com/GoldenBoughBot))
