@@ -158,8 +158,6 @@ Does your app use the `twitter` gem? Add it to the list below! (Please maintain 
 * [TweetPeddler](http://www.tweetpeddler.com) ([@tweet_peddler](https://twitter.com/tweet_peddler))
 * [Twegather](http://twegather.com) ([@twegather](https://twitter.com/twegather))
 * [twitter2jabber](https://github.com/blackwinter/twitter2jabber) ([@blackwinter221E](https://twitter.com/blackwinter221E))
-* [Twitter Ripper](http://www.t-ripper.net)
-* [Twitter Sucks!](http://www.twittersucks.com)
 * [Twurly](http://twurly.org/)
 * [Uberblog](https://blog.weltraumschaf.de/)
 * [UnfollowYou](https://github.com/babi4/unfollowyou) ([@UnfollowYou](https://twitter.com/unfollowyou))
